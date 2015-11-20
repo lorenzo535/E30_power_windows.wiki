@@ -10,4 +10,6 @@ The program decodes long or short power window button pulses and interprets them
 
 There also is a special sequence allowing to command all 4 windows up or down ... very useful on the convertible model cars.
 
+![](http://i68.servimg.com/u/f68/19/19/66/20/2015-010.jpg)
+
 ![](http://i68.servimg.com/u/f68/19/19/66/20/2015-011.jpg)
